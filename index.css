@@ -1,0 +1,26 @@
+.h1{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: blueviolet;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    color: white;
+
+}
+.h2{
+    display: flex;
+    background-color: antiquewhite;
+    height: 300px;
+}
+.first{
+    background-color: aqua;
+    height: 300px;
+    margin: 3px;
+    overflow: auto;
+}
+body{
+    position: fixed;
+}
+
